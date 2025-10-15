@@ -13,8 +13,6 @@
 ![CEMS Project](https://img.shields.io/badge/CEMS-Project-orange)
 ![GitHub Student](https://img.shields.io/badge/GitHub-Student-blue?logo=github&logoColor=white)
 ![Educational](https://img.shields.io/badge/Educational-Learning-yellow)
-![GPA Tracker](https://img.shields.io/badge/GPA-Tracker-purple)
-![Data Structures](https://img.shields.io/badge/Data-Structures-red)
 ![Demo Ready](https://img.shields.io/badge/Demo-Ready-success)
 ![Student Pack](https://img.shields.io/badge/StudentPack-Yes-brightgreen)
 
