@@ -1,7 +1,9 @@
 # Course Enrollment Management System (CEMS)
 
 **Author:** Abdelrahman Islam
+---
 **ID:** 2305152
+---
 **GitHub:** [https://github.com/AbdelrhmanIslam](https://github.com/AbdelrhmanIslam)
 
 ---
@@ -193,13 +195,13 @@ dart run cems.dart
 
 ## Screenshots
 
-### 1. Main Menu
+### 1. features
 
-![Main Menu](./01.PNG)
+![Add Student](./01.PNG)
 
-### 2. Adding a Student
+### 2. Main Menu
 
-![Add Student](./02.PNG)
+![Main Menu](./02.PNG)
 
 ### 3. Viewing Students & Courses
 
